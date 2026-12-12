@@ -1,3 +1,3 @@
 pandas
 plotly
-stremlit_option_menu
+streamlit-option-menu
